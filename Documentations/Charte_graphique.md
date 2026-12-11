@@ -48,7 +48,7 @@ Les couleurs sont prélevées sur le flyer et le logo de Virginie.
 | Texte et titres | Marron | `#3A2011` | Titres, textes, éléments du logo |
 | Accent | Vert | `#CAC696` | Boutons, bandeaux, liens, mise en valeur |
 
-**Règle de contraste** : le texte doit toujours rester bien lisible sur son fond (texte brun foncé sur fond clair, texte clair sur fond vert foncé).
+**Règle de contraste** : le texte doit toujours rester bien lisible sur son fond. Sur le fond blanc cassé comme sur le vert, le texte est en marron foncé. Les éléments verts (boutons, bandeaux) ont une fine bordure marron pour bien ressortir sur le fond blanc cassé.
 
 ---
 
@@ -71,12 +71,12 @@ Tailles indicatives, à ajuster à la maquette :
 ## 4. Boutons, bandeaux et photos
 
 **Boutons**
-- Forme arrondie, de couleur verte, avec un texte lisible.
+- Forme arrondie, de couleur verte, avec une fine bordure marron et un texte marron lisible.
 - Un seul style de bouton principal pour toutes les actions importantes (réserver, envoyer, se connecter).
 - Un aspect différent au survol et à l'appui, pour que l'action soit visible.
 
 **Bandeaux et titres**
-- Un bandeau de couleur douce derrière certains titres, dans l'esprit du flyer.
+- Un bandeau vert, avec une fine bordure marron, derrière certains titres, dans l'esprit du flyer.
 
 **Photos et vidéos**
 - Les photos clés illustrent les articles de présentation de la pension.
@@ -98,6 +98,6 @@ Tailles indicatives, à ajuster à la maquette :
 
 - Les couleurs choisies (blanc cassé, marron, vert) et leurs codes.
 - Le choix des polices (Cormorant Garamond et Lato).
-- L'usage du bandeau de couleur derrière les titres.
+- L'usage du bandeau vert à bordure marron derrière les titres.
 - L'utilisation du slogan du flyer sur la page d'accueil.
 - La version définitive de son flyer, si elle évolue.
